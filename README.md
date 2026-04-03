@@ -24,9 +24,6 @@ Estudiante de Economía Internacional con enfoque en analítica de datos, finanz
   Desarrollé modelos en Excel y Python para proyección de indicadores financieros y evaluación de escenarios.
   **→ Logro:** reducción del tiempo de análisis en ~40% mediante automatización de cálculos y generación de reportes.
 
-* **📉 Econometric Models:**
-  Implementé modelos VAR y pruebas de causalidad de Granger para analizar relaciones entre variables económicas.
-  **→ Logro:** identificación de relaciones estadísticamente significativas que mejoran la capacidad predictiva del modelo en horizontes de corto plazo.
 
 * **📊 BI Dashboards:**
   Diseñé dashboards interactivos en Power BI para monitoreo de KPIs y soporte a decisiones.
