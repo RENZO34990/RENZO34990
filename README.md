@@ -22,7 +22,7 @@ Estudiante de Economía Internacional con enfoque en analítica de datos, finanz
 
 * **📈 Cobranza Inteligente:**
   Diseñé un sistema de cobranza inteligente con machine learning en Python (Random Forest, scikit-learn) para predecir la probabilidad de pago de clientes morosos y priorizar acciones de recuperación por segmento.
-  **→ Logro:**: reducción del tiempo de priorización de cartera en ~40% y mejora en la tasa de contacto efectivo al enfocar esfuerzos en clientes con mayor probabilidad de pago.
+  **→ Logro:** reducción del tiempo de priorización de cartera en ~40% y mejora en la tasa de contacto efectivo al enfocar esfuerzos en clientes con mayor probabilidad de pago.
 
 ### 🌍 Interests
 
