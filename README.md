@@ -9,25 +9,20 @@ Estudiante de Economía Internacional con enfoque en analítica de datos, finanz
 ### 🧠 Skills & Expertise
 
 * **Data Analytics & BI:** Excel avanzado (dashboards, tablas dinámicas, automatización), SQL y Power BI para análisis y visualización de datos orientados a negocio.
-* **Programming:** Python aplicado a análisis de datos, automatización y casos financieros.
+* **Programming:** Python y R aplicado a análisis de datos, automatización y casos financieros.
 * **Business & Finance:** Fundamentos en finanzas corporativas, análisis de estados financieros y KPIs.
 * **Economic Analysis:** Formación en comercio internacional y econometría aplicada.
 * **Problem Solving:** Pensamiento analítico, estructuración de problemas y enfoque consultivo.
 
 ### 📊 Projects
 
-* **📦 Trade Data Analysis:**
-  Analicé datos de exportaciones por *HS Code* (2020–2024), identificando los principales mercados de destino y tendencias comerciales.
-  **→ Logro:** detección de variaciones interanuales relevantes y patrones de concentración que permiten explicar hasta ~70% del valor exportado en mercados clave.
+* **📦 Predictor de mercado ML:**
+  Diseñé un sistema de inteligencia comercial con Python y Machine Learning para predecir y visualizar oportunidades de exportación para PYMEs peruanas, integrando datos de Trade Map y BCRP.
+  **→ Logro:** generación automática de un ranking de 80 combinaciones producto-mercado con score predictivo (R² > 0.80), reduciendo el análisis de mercados internacionales de días a menos de un minuto.
 
-* **📈 Financial Data Modeling:**
-  Desarrollé modelos en Excel y Python para proyección de indicadores financieros y evaluación de escenarios.
-  **→ Logro:** reducción del tiempo de análisis en ~40% mediante automatización de cálculos y generación de reportes.
-
-
-* **📊 BI Dashboards:**
-  Diseñé dashboards interactivos en Power BI para monitoreo de KPIs y soporte a decisiones.
-  **→ Logro:** mejora en la interpretación de datos y reducción del tiempo de reporting en ~30%.
+* **📈 Cobranza Inteligente:**
+  Diseñé un sistema de cobranza inteligente con machine learning en Python (Random Forest, scikit-learn) para predecir la probabilidad de pago de clientes morosos y priorizar acciones de recuperación por segmento.
+  **→ Logro:**: reducción del tiempo de priorización de cartera en ~40% y mejora en la tasa de contacto efectivo al enfocar esfuerzos en clientes con mayor probabilidad de pago.
 
 ### 🌍 Interests
 
